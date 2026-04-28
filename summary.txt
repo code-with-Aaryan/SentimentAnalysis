@@ -1,0 +1,8 @@
+Sentiment Analysis on Product Reviews :-
+This project analyzed 5,000 Amazon Fine Food Reviews using Python and TextBlob. Reviews were classified into Positive, Negative, and Neutral sentiments based on polarity scores.
+
+Results showed that most reviews were Positive, indicating strong customer satisfaction. Negative reviews mainly mentioned poor taste, damaged packaging, stale products, and delayed delivery.
+
+Visualizations such as bar charts, pie charts, and word frequency charts helped understand patterns clearly.
+
+Recommendation: The company should focus on improving packaging and product consistency to reduce negative reviews.
